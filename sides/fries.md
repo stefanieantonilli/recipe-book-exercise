@@ -3,8 +3,8 @@
 
 ## Ingredients
 
-- potatoes
-- neutral oil
+- Potatoes
+- Neutral oil
 
 ## Instructions
 
